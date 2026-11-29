@@ -1,4 +1,4 @@
-# 🛡️ Phase 0: Orientation (Week 1–2)
+# 🛡️ Phase 0: Orientation (Week 1 – 2)
 
 > **Goal:** Understand the cybersecurity landscape *before* diving into tools and certifications.
 
@@ -24,11 +24,11 @@ Almost everything is built around the **CIA Triad**:
 
 | Area | Focus |
 |------|-------|
-| 🔴 Offensive (Red Team) | Penetration testing, red teaming, exploit development |
-| 🔵 Defensive (Blue Team) | SOC analysis, threat hunting, incident response, forensics |
-| ☁️ Engineering / Architecture | Cloud security, AppSec, DevSecOps, network security |
-| 📋 GRC | Governance, risk, compliance, auditing |
-| 🧬 Specialized | Malware analysis, reverse engineering, threat intel, OT/ICS |
+| 🔴 Offensive (Red Team) | Penetration Testing, Red Teaming, Exploit Development |
+| 🔵 Defensive (Blue Team) | SOC Analysis, Threat Hunting, Incident Response, Forensics |
+| ☁️ Engineering / Architecture | Cloud Security, AppSec, DevSecOps, Network Security |
+| 📋 GRC | Governance, Risk, Compliance, Auditing |
+| 🧬 Specialized | Malware Analysis, Reverse Engineering, Threat Intel, OT/ICS |
 
 Let's break each one down.
 
