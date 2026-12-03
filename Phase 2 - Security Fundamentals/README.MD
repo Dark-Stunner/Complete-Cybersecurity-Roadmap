@@ -1,4 +1,4 @@
-# 🔐 Phase 2: Security Fundamentals (Months 3–6)
+# 🔐 Phase 2: Security Fundamentals (Months 3 – 6)
 
 > **Goal:** Learn the core concepts, common attacks, and defensive tools that every cybersecurity professional needs, and start practicing them hands-on.
 
