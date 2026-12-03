@@ -10,7 +10,7 @@ In Phase 1 you learned how systems and networks work. Now you learn **how they g
 
 | # | Area | What You'll Learn |
 |---|------|-------------------|
-| 🔑 | Core Concepts | The principles and vocabulary behind all security work |
+| 🔑 | Core Concepts | The principles and vocabulary behind all Security work |
 | 🌐 | Web Security (OWASP Top 10) | How web applications are attacked and defended |
 | 🧪 | Hands-On Practice | Labs and CTFs to build real skills |
 | 🏅 | Certification | Security+ as a recognized entry-level credential |
